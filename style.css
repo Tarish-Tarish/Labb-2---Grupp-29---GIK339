@@ -9,7 +9,7 @@ body {
 }
 
 /* Denna kod samt video-koden (HTML) har vi tagit hjälp från nätet då vi ville stylea en snygg sida*/
-#bgVideo {
+/* #bgVideo {
     position: fixed;
     top: 0;
     left: 0;
@@ -17,7 +17,7 @@ body {
     height: 100%;
     object-fit: cover;
     z-index: -1;
-}
+} */
 
 /* Box-shadow har vi tagit från en CSS-preset vi även hittat */
 h1 {
